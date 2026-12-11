@@ -6,4 +6,8 @@ public class Main {
         System.out.println("Welcome to Java programming.");
         System.out.println("Join us and learn Java.");
     }
+
+    public static int sub(int a, int b){
+        return a - b;
+    }
 }
